@@ -1,473 +1,474 @@
 {
-  "input_count": 461,
-  "privacy_safe_count": 461,
+  "input_count": 457,
+  "privacy_safe_count": 457,
   "reviews_with_pii": 66,
   "pii_detection_counts": {
-    "account_id": 66,
-    "long_numeric_id": 3,
-    "order_id": 9
+    "order_id": 6,
+    "account_id": 64,
+    "long_numeric_id": 5,
+    "username": 1
   },
   "affected_reviews": [
     {
-      "index": 2,
-      "review_id": "play_store-2026-11-14-00013",
+      "index": 4,
+      "review_id": "play_store-2026-11-21-00021",
+      "pii_types": [
+        "order_id"
+      ]
+    },
+    {
+      "index": 5,
+      "review_id": "play_store-2026-11-21-00039",
       "pii_types": [
         "account_id"
       ]
     },
     {
-      "index": 13,
-      "review_id": "play_store-2026-11-13-00063",
-      "pii_types": [
-        "account_id"
-      ]
-    },
-    {
-      "index": 21,
-      "review_id": "play_store-2026-11-13-00091",
-      "pii_types": [
-        "account_id"
-      ]
-    },
-    {
-      "index": 22,
-      "review_id": "play_store-2026-11-13-00093",
-      "pii_types": [
-        "account_id"
-      ]
-    },
-    {
-      "index": 30,
-      "review_id": "play_store-2026-11-13-00115",
-      "pii_types": [
-        "account_id"
-      ]
-    },
-    {
-      "index": 34,
-      "review_id": "play_store-2026-11-13-00130",
-      "pii_types": [
-        "account_id"
-      ]
-    },
-    {
-      "index": 47,
-      "review_id": "play_store-2026-11-13-00158",
-      "pii_types": [
-        "account_id"
-      ]
-    },
-    {
-      "index": 63,
-      "review_id": "play_store-2026-11-12-00220",
-      "pii_types": [
-        "account_id"
-      ]
-    },
-    {
-      "index": 66,
-      "review_id": "play_store-2026-11-12-00230",
-      "pii_types": [
-        "account_id"
-      ]
-    },
-    {
-      "index": 67,
-      "review_id": "play_store-2026-11-12-00231",
-      "pii_types": [
-        "account_id"
-      ]
-    },
-    {
-      "index": 80,
-      "review_id": "play_store-2026-11-11-00281",
-      "pii_types": [
-        "account_id"
-      ]
-    },
-    {
-      "index": 84,
-      "review_id": "play_store-2026-11-11-00297",
-      "pii_types": [
-        "account_id"
-      ]
-    },
-    {
-      "index": 86,
-      "review_id": "play_store-2026-11-11-00305",
+      "index": 9,
+      "review_id": "play_store-2026-11-21-00060",
       "pii_types": [
         "long_numeric_id"
       ]
     },
     {
-      "index": 90,
-      "review_id": "play_store-2026-11-11-00323",
+      "index": 10,
+      "review_id": "play_store-2026-11-20-00061",
       "pii_types": [
         "account_id"
       ]
     },
     {
-      "index": 93,
-      "review_id": "play_store-2026-11-11-00331",
+      "index": 17,
+      "review_id": "play_store-2026-11-20-00079",
+      "pii_types": [
+        "order_id"
+      ]
+    },
+    {
+      "index": 28,
+      "review_id": "play_store-2026-11-20-00097",
+      "pii_types": [
+        "account_id"
+      ]
+    },
+    {
+      "index": 31,
+      "review_id": "play_store-2026-11-20-00115",
+      "pii_types": [
+        "account_id"
+      ]
+    },
+    {
+      "index": 32,
+      "review_id": "play_store-2026-11-20-00117",
+      "pii_types": [
+        "account_id"
+      ]
+    },
+    {
+      "index": 38,
+      "review_id": "play_store-2026-11-20-00134",
+      "pii_types": [
+        "username"
+      ]
+    },
+    {
+      "index": 43,
+      "review_id": "play_store-2026-11-20-00152",
+      "pii_types": [
+        "account_id"
+      ]
+    },
+    {
+      "index": 45,
+      "review_id": "play_store-2026-11-20-00157",
+      "pii_types": [
+        "account_id"
+      ]
+    },
+    {
+      "index": 46,
+      "review_id": "play_store-2026-11-20-00159",
+      "pii_types": [
+        "account_id"
+      ]
+    },
+    {
+      "index": 69,
+      "review_id": "play_store-2026-11-19-00229",
+      "pii_types": [
+        "order_id"
+      ]
+    },
+    {
+      "index": 74,
+      "review_id": "play_store-2026-11-19-00252",
+      "pii_types": [
+        "account_id"
+      ]
+    },
+    {
+      "index": 85,
+      "review_id": "play_store-2026-11-18-00294",
+      "pii_types": [
+        "long_numeric_id"
+      ]
+    },
+    {
+      "index": 92,
+      "review_id": "play_store-2026-11-18-00334",
+      "pii_types": [
+        "account_id"
+      ]
+    },
+    {
+      "index": 108,
+      "review_id": "play_store-2026-11-17-00399",
       "pii_types": [
         "account_id"
       ]
     },
     {
       "index": 115,
-      "review_id": "play_store-2026-11-11-00395",
+      "review_id": "play_store-2026-11-17-00422",
       "pii_types": [
         "account_id"
       ]
     },
     {
-      "index": 119,
-      "review_id": "play_store-2026-11-10-00415",
+      "index": 128,
+      "review_id": "play_store-2026-11-16-00473",
       "pii_types": [
         "account_id"
       ]
     },
     {
-      "index": 148,
-      "review_id": "play_store-2026-11-09-00513",
+      "index": 132,
+      "review_id": "play_store-2026-11-16-00480",
       "pii_types": [
         "account_id"
       ]
     },
     {
-      "index": 152,
-      "review_id": "play_store-2026-11-09-00523",
+      "index": 134,
+      "review_id": "play_store-2026-11-16-00482",
       "pii_types": [
         "account_id"
       ]
     },
     {
       "index": 153,
-      "review_id": "play_store-2026-11-09-00524",
+      "review_id": "play_store-2026-11-15-00568",
       "pii_types": [
         "account_id"
       ]
     },
     {
-      "index": 158,
-      "review_id": "play_store-2026-11-09-00544",
+      "index": 162,
+      "review_id": "play_store-2026-11-14-00624",
       "pii_types": [
-        "long_numeric_id"
+        "account_id"
       ]
     },
     {
-      "index": 165,
-      "review_id": "play_store-2026-11-09-00561",
+      "index": 171,
+      "review_id": "play_store-2026-11-13-00666",
       "pii_types": [
-        "order_id"
+        "account_id"
       ]
     },
     {
-      "index": 168,
-      "review_id": "play_store-2026-11-09-00567",
+      "index": 178,
+      "review_id": "play_store-2026-11-13-00693",
       "pii_types": [
         "account_id"
       ]
     },
     {
       "index": 179,
-      "review_id": "play_store-2026-11-08-00593",
+      "review_id": "play_store-2026-11-13-00695",
       "pii_types": [
         "account_id"
       ]
     },
     {
-      "index": 186,
-      "review_id": "play_store-2026-11-08-00629",
+      "index": 187,
+      "review_id": "play_store-2026-11-13-00715",
       "pii_types": [
         "account_id"
       ]
     },
     {
-      "index": 200,
-      "review_id": "play_store-2026-11-07-00688",
+      "index": 190,
+      "review_id": "play_store-2026-11-13-00728",
       "pii_types": [
         "account_id"
       ]
     },
     {
-      "index": 203,
-      "review_id": "play_store-2026-11-07-00701",
+      "index": 202,
+      "review_id": "play_store-2026-11-13-00754",
       "pii_types": [
         "account_id"
       ]
     },
     {
-      "index": 206,
-      "review_id": "play_store-2026-11-07-00710",
+      "index": 217,
+      "review_id": "play_store-2026-11-12-00810",
       "pii_types": [
         "account_id"
       ]
     },
     {
-      "index": 207,
-      "review_id": "play_store-2026-11-07-00723",
-      "pii_types": [
-        "account_id",
-        "order_id"
-      ]
-    },
-    {
-      "index": 225,
-      "review_id": "play_store-2026-11-06-00792",
+      "index": 220,
+      "review_id": "play_store-2026-11-12-00820",
       "pii_types": [
         "account_id"
       ]
     },
     {
-      "index": 233,
-      "review_id": "play_store-2026-11-06-00814",
+      "index": 221,
+      "review_id": "play_store-2026-11-12-00821",
       "pii_types": [
         "account_id"
       ]
     },
     {
-      "index": 237,
-      "review_id": "play_store-2026-11-06-00821",
+      "index": 234,
+      "review_id": "play_store-2026-11-11-00868",
       "pii_types": [
         "account_id"
       ]
     },
     {
-      "index": 252,
-      "review_id": "play_store-2026-11-05-00877",
-      "pii_types": [
-        "account_id",
-        "order_id"
-      ]
-    },
-    {
-      "index": 256,
-      "review_id": "play_store-2026-11-05-00900",
+      "index": 238,
+      "review_id": "play_store-2026-11-11-00884",
       "pii_types": [
         "account_id"
       ]
     },
     {
-      "index": 264,
-      "review_id": "play_store-2026-11-05-00931",
+      "index": 240,
+      "review_id": "play_store-2026-11-11-00891",
+      "pii_types": [
+        "long_numeric_id"
+      ]
+    },
+    {
+      "index": 244,
+      "review_id": "play_store-2026-11-11-00907",
       "pii_types": [
         "account_id"
       ]
     },
     {
-      "index": 265,
-      "review_id": "play_store-2026-11-05-00936",
-      "pii_types": [
-        "account_id"
-      ]
-    },
-    {
-      "index": 266,
-      "review_id": "play_store-2026-11-04-00941",
+      "index": 246,
+      "review_id": "play_store-2026-11-11-00914",
       "pii_types": [
         "account_id"
       ]
     },
     {
       "index": 268,
-      "review_id": "play_store-2026-11-04-00953",
+      "review_id": "play_store-2026-11-11-00977",
       "pii_types": [
         "account_id"
       ]
     },
     {
-      "index": 269,
-      "review_id": "play_store-2026-11-04-00971",
+      "index": 272,
+      "review_id": "play_store-2026-11-10-00996",
       "pii_types": [
         "account_id"
       ]
     },
     {
-      "index": 277,
-      "review_id": "play_store-2026-11-04-01009",
+      "index": 300,
+      "review_id": "play_store-2026-11-09-01089",
       "pii_types": [
         "account_id"
       ]
     },
     {
-      "index": 281,
-      "review_id": "play_store-2026-11-04-01017",
-      "pii_types": [
-        "account_id"
-      ]
-    },
-    {
-      "index": 290,
-      "review_id": "play_store-2026-11-03-01065",
-      "pii_types": [
-        "account_id"
-      ]
-    },
-    {
-      "index": 296,
-      "review_id": "play_store-2026-11-03-01090",
+      "index": 304,
+      "review_id": "play_store-2026-11-09-01098",
       "pii_types": [
         "account_id"
       ]
     },
     {
       "index": 305,
-      "review_id": "play_store-2026-11-03-01112",
+      "review_id": "play_store-2026-11-09-01099",
       "pii_types": [
         "account_id"
       ]
     },
     {
-      "index": 309,
-      "review_id": "play_store-2026-11-02-01130",
+      "index": 310,
+      "review_id": "play_store-2026-11-09-01119",
       "pii_types": [
-        "account_id"
+        "long_numeric_id"
       ]
     },
     {
       "index": 317,
-      "review_id": "play_store-2026-11-02-01176",
-      "pii_types": [
-        "account_id"
-      ]
-    },
-    {
-      "index": 322,
-      "review_id": "play_store-2026-11-02-01194",
+      "review_id": "play_store-2026-11-09-01136",
       "pii_types": [
         "order_id"
       ]
     },
     {
+      "index": 320,
+      "review_id": "play_store-2026-11-09-01142",
+      "pii_types": [
+        "account_id"
+      ]
+    },
+    {
+      "index": 331,
+      "review_id": "play_store-2026-11-08-01168",
+      "pii_types": [
+        "account_id"
+      ]
+    },
+    {
       "index": 338,
-      "review_id": "play_store-2026-11-01-01259",
+      "review_id": "play_store-2026-11-08-01204",
       "pii_types": [
         "account_id"
       ]
     },
     {
-      "index": 348,
-      "review_id": "play_store-2026-10-31-01319",
+      "index": 352,
+      "review_id": "play_store-2026-11-07-01263",
       "pii_types": [
         "account_id"
       ]
     },
     {
-      "index": 349,
-      "review_id": "play_store-2026-10-30-01323",
+      "index": 355,
+      "review_id": "play_store-2026-11-07-01276",
       "pii_types": [
         "account_id"
       ]
     },
     {
-      "index": 354,
-      "review_id": "play_store-2026-10-30-01332",
+      "index": 358,
+      "review_id": "play_store-2026-11-07-01285",
       "pii_types": [
         "account_id"
       ]
     },
     {
       "index": 359,
-      "review_id": "play_store-2026-10-30-01345",
+      "review_id": "play_store-2026-11-07-01298",
       "pii_types": [
-        "account_id"
-      ]
-    },
-    {
-      "index": 362,
-      "review_id": "play_store-2026-10-30-01350",
-      "pii_types": [
-        "account_id"
-      ]
-    },
-    {
-      "index": 373,
-      "review_id": "play_store-2026-10-30-01376",
-      "pii_types": [
+        "account_id",
         "order_id"
       ]
     },
     {
-      "index": 378,
-      "review_id": "play_store-2026-10-30-01396",
+      "index": 377,
+      "review_id": "play_store-2026-11-06-01367",
       "pii_types": [
         "account_id"
       ]
     },
     {
-      "index": 393,
-      "review_id": "play_store-2026-10-29-01451",
+      "index": 385,
+      "review_id": "play_store-2026-11-06-01389",
       "pii_types": [
         "account_id"
       ]
     },
     {
-      "index": 396,
-      "review_id": "play_store-2026-10-29-01467",
+      "index": 389,
+      "review_id": "play_store-2026-11-06-01396",
       "pii_types": [
+        "account_id"
+      ]
+    },
+    {
+      "index": 404,
+      "review_id": "play_store-2026-11-05-01452",
+      "pii_types": [
+        "account_id",
         "order_id"
       ]
     },
     {
-      "index": 398,
-      "review_id": "play_store-2026-10-29-01480",
+      "index": 408,
+      "review_id": "play_store-2026-11-05-01475",
       "pii_types": [
         "account_id"
       ]
     },
     {
-      "index": 399,
-      "review_id": "play_store-2026-10-29-01481",
-      "pii_types": [
-        "order_id"
-      ]
-    },
-    {
-      "index": 400,
-      "review_id": "play_store-2026-10-29-01487",
-      "pii_types": [
-        "order_id"
-      ]
-    },
-    {
-      "index": 426,
-      "review_id": "play_store-2026-10-28-01552",
+      "index": 416,
+      "review_id": "play_store-2026-11-05-01506",
       "pii_types": [
         "account_id"
       ]
     },
     {
-      "index": 428,
-      "review_id": "play_store-2026-10-28-01554",
+      "index": 417,
+      "review_id": "play_store-2026-11-05-01511",
+      "pii_types": [
+        "account_id"
+      ]
+    },
+    {
+      "index": 418,
+      "review_id": "play_store-2026-11-04-01516",
+      "pii_types": [
+        "account_id"
+      ]
+    },
+    {
+      "index": 420,
+      "review_id": "play_store-2026-11-04-01528",
+      "pii_types": [
+        "account_id"
+      ]
+    },
+    {
+      "index": 421,
+      "review_id": "play_store-2026-11-04-01546",
       "pii_types": [
         "account_id"
       ]
     },
     {
       "index": 429,
-      "review_id": "play_store-2026-10-28-01558",
+      "review_id": "play_store-2026-11-04-01584",
       "pii_types": [
         "account_id"
       ]
     },
     {
-      "index": 437,
-      "review_id": "play_store-2026-10-28-01588",
-      "pii_types": [
-        "order_id"
-      ]
-    },
-    {
-      "index": 440,
-      "review_id": "play_store-2026-10-28-01602",
+      "index": 433,
+      "review_id": "play_store-2026-11-04-01592",
       "pii_types": [
         "account_id"
       ]
     },
     {
-      "index": 461,
-      "review_id": "play_store-2026-10-27-01684",
+      "index": 442,
+      "review_id": "play_store-2026-11-03-01640",
+      "pii_types": [
+        "account_id"
+      ]
+    },
+    {
+      "index": 448,
+      "review_id": "play_store-2026-11-03-01664",
+      "pii_types": [
+        "account_id"
+      ]
+    },
+    {
+      "index": 457,
+      "review_id": "play_store-2026-11-03-01686",
       "pii_types": [
         "account_id"
       ]
