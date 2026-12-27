@@ -1,11 +1,15 @@
 {
-  "input_count": 1674,
-  "normalized_count": 480,
-  "rejected_count": 1194,
+  "input_count": 1662,
+  "normalized_count": 460,
+  "rejected_count": 1202,
   "rejected_records": [
     {
       "index": 1,
       "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 2,
+      "reason": "review contains emoji"
     },
     {
       "index": 3,
@@ -21,18 +25,18 @@
     },
     {
       "index": 6,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 7,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 8,
-      "reason": "review contains emoji"
+      "index": 9,
+      "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 9,
+      "index": 10,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -40,35 +44,27 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 12,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
       "index": 13,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 14,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 15,
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 16,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 17,
+      "index": 18,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 18,
-      "reason": "review contains emoji"
-    },
-    {
       "index": 19,
-      "reason": "review contains emoji"
-    },
-    {
-      "index": 20,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -76,28 +72,24 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 23,
+      "index": 22,
       "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 24,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 25,
-      "reason": "review contains emoji"
     },
     {
       "index": 26,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
-      "index": 27,
-      "reason": "review contains emoji"
+      "index": 28,
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 29,
       "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 32,
+      "reason": "review contains emoji"
     },
     {
       "index": 33,
@@ -105,15 +97,11 @@
     },
     {
       "index": 34,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 35,
       "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 36,
-      "reason": "review contains emoji"
     },
     {
       "index": 37,
@@ -128,12 +116,12 @@
       "reason": "review contains emoji"
     },
     {
-      "index": 42,
-      "reason": "review contains emoji"
+      "index": 41,
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 43,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 44,
@@ -141,11 +129,11 @@
     },
     {
       "index": 45,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 47,
-      "reason": "review_text has fewer than 6 words"
+      "index": 46,
+      "reason": "review contains emoji"
     },
     {
       "index": 48,
@@ -153,6 +141,10 @@
     },
     {
       "index": 49,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 50,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -164,19 +156,19 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
+      "index": 53,
+      "reason": "review contains emoji"
+    },
+    {
       "index": 54,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
-      "index": 56,
-      "reason": "review_text has fewer than 6 words"
+      "index": 55,
+      "reason": "review contains emoji"
     },
     {
-      "index": 57,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 58,
+      "index": 59,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -193,15 +185,15 @@
     },
     {
       "index": 64,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 65,
       "reason": "review contains emoji"
     },
     {
-      "index": 66,
+      "index": 65,
       "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 66,
+      "reason": "review contains emoji"
     },
     {
       "index": 67,
@@ -209,19 +201,23 @@
     },
     {
       "index": 69,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 70,
       "reason": "review contains emoji"
     },
     {
-      "index": 71,
-      "reason": "review contains emoji"
+      "index": 72,
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 73,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 74,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 75,
@@ -229,43 +225,83 @@
     },
     {
       "index": 76,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 80,
-      "reason": "review contains emoji"
+      "index": 78,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 79,
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 81,
+      "reason": "review contains emoji"
+    },
+    {
+      "index": 82,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 83,
       "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 84,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 85,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 90,
+      "index": 86,
       "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 87,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 88,
+      "reason": "non-English review_text"
+    },
+    {
+      "index": 89,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 90,
+      "reason": "review contains emoji"
     },
     {
       "index": 91,
       "reason": "review_text has fewer than 6 words"
     },
     {
+      "index": 92,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
       "index": 93,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 94,
       "reason": "review contains emoji"
     },
     {
-      "index": 96,
+      "index": 95,
       "reason": "review contains emoji"
     },
     {
       "index": 97,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 98,
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 99,
@@ -281,14 +317,10 @@
     },
     {
       "index": 102,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 103,
       "reason": "review contains emoji"
     },
     {
-      "index": 104,
+      "index": 103,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -301,11 +333,7 @@
     },
     {
       "index": 107,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 108,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 109,
@@ -320,19 +348,11 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 112,
-      "reason": "review contains emoji"
-    },
-    {
-      "index": 113,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 114,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
       "index": 115,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 116,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -340,31 +360,19 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 118,
-      "reason": "review contains emoji"
-    },
-    {
       "index": 119,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 121,
+      "index": 120,
       "reason": "review contains emoji"
+    },
+    {
+      "index": 121,
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 122,
-      "reason": "review contains emoji"
-    },
-    {
-      "index": 123,
-      "reason": "review contains emoji"
-    },
-    {
-      "index": 124,
-      "reason": "review contains emoji"
-    },
-    {
-      "index": 125,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -376,51 +384,19 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 128,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 129,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 130,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 132,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 133,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 134,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 135,
-      "reason": "non-English review_text"
+      "index": 131,
+      "reason": "review contains emoji"
     },
     {
       "index": 136,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 137,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "non-English review_text"
     },
     {
       "index": 138,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 140,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 141,
+      "index": 139,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -429,7 +405,7 @@
     },
     {
       "index": 143,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 144,
@@ -445,18 +421,34 @@
     },
     {
       "index": 147,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 148,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 152,
-      "reason": "non-English review_text"
+      "index": 149,
+      "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 155,
+      "index": 150,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 151,
+      "reason": "review contains emoji"
+    },
+    {
+      "index": 152,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 153,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 154,
       "reason": "review contains emoji"
     },
     {
@@ -465,7 +457,7 @@
     },
     {
       "index": 157,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 158,
@@ -473,34 +465,34 @@
     },
     {
       "index": 159,
-      "reason": "review contains emoji"
-    },
-    {
-      "index": 161,
-      "reason": "review contains emoji"
-    },
-    {
-      "index": 164,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 165,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 168,
       "reason": "non-English review_text"
     },
     {
-      "index": 170,
+      "index": 162,
       "reason": "review contains emoji"
     },
     {
-      "index": 171,
+      "index": 165,
+      "reason": "review contains emoji"
+    },
+    {
+      "index": 166,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 172,
+      "index": 167,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 169,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 170,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 171,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -512,23 +504,23 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 175,
-      "reason": "review_text has fewer than 6 words"
+      "index": 176,
+      "reason": "non-English review_text"
     },
     {
-      "index": 176,
+      "index": 178,
       "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 179,
-      "reason": "review contains emoji"
-    },
-    {
-      "index": 180,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 181,
+      "index": 180,
+      "reason": "review contains emoji"
+    },
+    {
+      "index": 182,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -536,16 +528,8 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 184,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
       "index": 185,
       "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 186,
-      "reason": "review contains emoji"
     },
     {
       "index": 187,
@@ -553,7 +537,11 @@
     },
     {
       "index": 188,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 189,
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 190,
@@ -564,20 +552,12 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 192,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
       "index": 193,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 194,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
       "index": 195,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 196,
@@ -588,7 +568,15 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 200,
+      "index": 198,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 199,
+      "reason": "review contains emoji"
+    },
+    {
+      "index": 201,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -596,7 +584,7 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 204,
+      "index": 203,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -616,32 +604,32 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 209,
+      "index": 211,
       "reason": "review contains emoji"
     },
     {
-      "index": 211,
+      "index": 213,
       "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 214,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
-      "index": 215,
+      "index": 217,
       "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 218,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 219,
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 220,
-      "reason": "review contains emoji"
-    },
-    {
-      "index": 221,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 222,
@@ -653,31 +641,31 @@
     },
     {
       "index": 224,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 225,
       "reason": "review contains emoji"
     },
     {
-      "index": 226,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
       "index": 227,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 228,
+      "index": 229,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 230,
+      "reason": "review contains emoji"
+    },
+    {
+      "index": 231,
       "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 232,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 233,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 234,
@@ -685,27 +673,35 @@
     },
     {
       "index": 235,
-      "reason": "review contains emoji"
-    },
-    {
-      "index": 238,
-      "reason": "review contains emoji"
-    },
-    {
-      "index": 239,
       "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 236,
+      "reason": "review contains emoji"
+    },
+    {
+      "index": 237,
+      "reason": "review contains emoji"
     },
     {
       "index": 240,
       "reason": "review_text has fewer than 6 words"
     },
     {
+      "index": 241,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
       "index": 242,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 243,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "non-English review_text"
+    },
+    {
+      "index": 244,
+      "reason": "review contains emoji"
     },
     {
       "index": 245,
@@ -716,16 +712,16 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 247,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
       "index": 248,
       "reason": "review contains emoji"
     },
     {
+      "index": 249,
+      "reason": "review contains emoji"
+    },
+    {
       "index": 250,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 251,
@@ -736,8 +732,12 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 253,
+      "index": 254,
       "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 255,
+      "reason": "non-English review_text"
     },
     {
       "index": 256,
@@ -749,7 +749,7 @@
     },
     {
       "index": 259,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 260,
@@ -757,14 +757,14 @@
     },
     {
       "index": 261,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "non-English review_text"
     },
     {
       "index": 262,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 263,
+      "index": 264,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -773,11 +773,11 @@
     },
     {
       "index": 267,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 268,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 269,
@@ -788,8 +788,16 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 273,
+      "index": 271,
+      "reason": "review contains emoji"
+    },
+    {
+      "index": 272,
       "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 273,
+      "reason": "review contains emoji"
     },
     {
       "index": 274,
@@ -797,10 +805,6 @@
     },
     {
       "index": 275,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 276,
       "reason": "review contains emoji"
     },
     {
@@ -813,39 +817,47 @@
     },
     {
       "index": 279,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 280,
       "reason": "non-English review_text"
     },
     {
-      "index": 283,
+      "index": 282,
       "reason": "review contains emoji"
+    },
+    {
+      "index": 284,
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 285,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 286,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 287,
       "reason": "review contains emoji"
+    },
+    {
+      "index": 288,
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 289,
       "reason": "review_text has fewer than 6 words"
     },
     {
+      "index": 290,
+      "reason": "review contains emoji"
+    },
+    {
       "index": 291,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 292,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
       "index": 293,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 294,
@@ -853,26 +865,34 @@
     },
     {
       "index": 295,
-      "reason": "review contains emoji"
-    },
-    {
-      "index": 296,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "non-English review_text"
     },
     {
       "index": 297,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "non-English review_text"
     },
     {
       "index": 298,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 299,
+      "reason": "review contains emoji"
+    },
+    {
+      "index": 300,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 301,
       "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 302,
+      "reason": "non-English review_text"
+    },
+    {
+      "index": 303,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -885,38 +905,38 @@
     },
     {
       "index": 307,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
-      "index": 308,
+      "index": 309,
       "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 310,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 311,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 312,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 313,
       "reason": "review contains emoji"
     },
     {
-      "index": 314,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
       "index": 315,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 316,
+      "reason": "review contains emoji"
+    },
+    {
+      "index": 317,
+      "reason": "review contains emoji"
+    },
+    {
+      "index": 318,
       "reason": "review contains emoji"
     },
     {
@@ -924,16 +944,20 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 321,
+      "index": 320,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 323,
-      "reason": "review_text has fewer than 6 words"
+      "index": 321,
+      "reason": "review contains emoji"
+    },
+    {
+      "index": 322,
+      "reason": "review contains emoji"
     },
     {
       "index": 324,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 325,
@@ -948,31 +972,19 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 328,
-      "reason": "review contains emoji"
-    },
-    {
       "index": 329,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 330,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 331,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 332,
-      "reason": "review contains emoji"
-    },
-    {
-      "index": 333,
-      "reason": "review contains emoji"
-    },
-    {
-      "index": 334,
+      "index": 335,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -985,38 +997,42 @@
     },
     {
       "index": 338,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 339,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 340,
+      "index": 341,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 341,
+      "index": 342,
       "reason": "review contains emoji"
     },
     {
       "index": 343,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 344,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 345,
+      "index": 346,
       "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 347,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
-      "index": 350,
+      "index": 348,
+      "reason": "review contains emoji"
+    },
+    {
+      "index": 349,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -1025,11 +1041,7 @@
     },
     {
       "index": 352,
-      "reason": "non-English review_text"
-    },
-    {
-      "index": 353,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 354,
@@ -1037,18 +1049,22 @@
     },
     {
       "index": 355,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 356,
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 357,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
-      "index": 360,
-      "reason": "review_text has fewer than 6 words"
+      "index": 358,
+      "reason": "review contains emoji"
     },
     {
-      "index": 361,
+      "index": 359,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -1060,27 +1076,27 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
+      "index": 364,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
       "index": 365,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 368,
-      "reason": "review contains emoji"
+      "index": 367,
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 369,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 370,
-      "reason": "review_text has fewer than 6 words"
+      "index": 371,
+      "reason": "review contains emoji"
     },
     {
-      "index": 372,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 375,
+      "index": 374,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -1088,7 +1104,11 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 377,
+      "index": 378,
+      "reason": "review contains emoji"
+    },
+    {
+      "index": 379,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -1113,27 +1133,39 @@
     },
     {
       "index": 385,
-      "reason": "non-English review_text"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 386,
       "reason": "review_text has fewer than 6 words"
     },
     {
+      "index": 387,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
       "index": 388,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 389,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 390,
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 391,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 394,
-      "reason": "review_text has fewer than 6 words"
+      "index": 393,
+      "reason": "review contains emoji"
     },
     {
       "index": 395,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 396,
@@ -1152,8 +1184,12 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 402,
+      "index": 401,
       "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 403,
+      "reason": "review contains emoji"
     },
     {
       "index": 404,
@@ -1161,7 +1197,7 @@
     },
     {
       "index": 405,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 407,
@@ -1169,7 +1205,7 @@
     },
     {
       "index": 408,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 409,
@@ -1177,19 +1213,23 @@
     },
     {
       "index": 410,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 411,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 413,
-      "reason": "review contains emoji"
+      "index": 412,
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 414,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 416,
+      "reason": "non-English review_text"
     },
     {
       "index": 417,
@@ -1197,14 +1237,6 @@
     },
     {
       "index": 419,
-      "reason": "review contains emoji"
-    },
-    {
-      "index": 420,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 421,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -1220,10 +1252,6 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 427,
-      "reason": "review contains emoji"
-    },
-    {
       "index": 428,
       "reason": "review_text has fewer than 6 words"
     },
@@ -1237,7 +1265,11 @@
     },
     {
       "index": 431,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 432,
+      "reason": "non-English review_text"
     },
     {
       "index": 433,
@@ -1245,10 +1277,22 @@
     },
     {
       "index": 434,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 435,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 436,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 437,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 438,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -1257,18 +1301,26 @@
     },
     {
       "index": 442,
+      "reason": "review contains emoji"
+    },
+    {
+      "index": 443,
       "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 444,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 445,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 446,
+      "index": 447,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 448,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -1276,7 +1328,15 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
+      "index": 450,
+      "reason": "review contains emoji"
+    },
+    {
       "index": 451,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 452,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -1285,58 +1345,54 @@
     },
     {
       "index": 454,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 455,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 456,
+      "index": 457,
       "reason": "review contains emoji"
     },
     {
-      "index": 457,
+      "index": 458,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 459,
-      "reason": "review_text has fewer than 6 words"
+      "index": 461,
+      "reason": "review contains emoji"
     },
     {
-      "index": 460,
-      "reason": "review_text has fewer than 6 words"
+      "index": 462,
+      "reason": "review contains emoji"
     },
     {
       "index": 463,
       "reason": "review contains emoji"
     },
     {
-      "index": 464,
-      "reason": "review contains emoji"
-    },
-    {
       "index": 466,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 467,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 468,
+      "index": 469,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 469,
-      "reason": "review contains emoji"
-    },
-    {
       "index": 470,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 471,
+      "index": 472,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 473,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -1352,7 +1408,7 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 477,
+      "index": 478,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -1361,14 +1417,14 @@
     },
     {
       "index": 480,
-      "reason": "non-English review_text"
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 481,
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 483,
-      "reason": "review contains emoji"
-    },
-    {
-      "index": 484,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -1377,11 +1433,15 @@
     },
     {
       "index": 486,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 487,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 488,
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 489,
@@ -1392,12 +1452,8 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 491,
-      "reason": "review contains emoji"
-    },
-    {
       "index": 492,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 493,
@@ -1409,19 +1465,19 @@
     },
     {
       "index": 495,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 496,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 497,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 498,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 499,
@@ -1429,7 +1485,7 @@
     },
     {
       "index": 500,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 501,
@@ -1437,47 +1493,55 @@
     },
     {
       "index": 502,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 503,
+      "reason": "review contains emoji"
+    },
+    {
+      "index": 504,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 505,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 507,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 508,
-      "reason": "review_text has fewer than 6 words"
+      "index": 506,
+      "reason": "review contains emoji"
     },
     {
       "index": 509,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 512,
+      "index": 510,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 513,
+      "index": 511,
       "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 512,
+      "reason": "review contains emoji"
+    },
+    {
+      "index": 513,
+      "reason": "review contains emoji"
+    },
+    {
+      "index": 514,
+      "reason": "review contains emoji"
     },
     {
       "index": 515,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 516,
-      "reason": "review contains emoji"
+      "index": 517,
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 518,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 519,
@@ -1485,15 +1549,15 @@
     },
     {
       "index": 520,
-      "reason": "non-English review_text"
+      "reason": "review contains emoji"
     },
     {
-      "index": 522,
+      "index": 521,
       "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 523,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 524,
@@ -1501,10 +1565,6 @@
     },
     {
       "index": 525,
-      "reason": "review contains emoji"
-    },
-    {
-      "index": 526,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -1512,32 +1572,32 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 528,
-      "reason": "review contains emoji"
-    },
-    {
       "index": 529,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 530,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 531,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 532,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 533,
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 534,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 536,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 537,
@@ -1545,7 +1605,7 @@
     },
     {
       "index": 538,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 539,
@@ -1557,14 +1617,14 @@
     },
     {
       "index": 541,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 542,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 543,
+      "index": 544,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -1572,15 +1632,19 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 547,
+      "index": 546,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 548,
-      "reason": "review_text has fewer than 6 words"
+      "index": 547,
+      "reason": "review contains emoji"
     },
     {
       "index": 549,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 550,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -1589,15 +1653,15 @@
     },
     {
       "index": 552,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 553,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 555,
-      "reason": "review contains emoji"
+      "index": 554,
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 556,
@@ -1609,14 +1673,14 @@
     },
     {
       "index": 558,
+      "reason": "review contains emoji"
+    },
+    {
+      "index": 559,
       "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 560,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 561,
       "reason": "review contains emoji"
     },
     {
@@ -1624,7 +1688,7 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 563,
+      "index": 566,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -1637,30 +1701,30 @@
     },
     {
       "index": 569,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 570,
       "reason": "review_text has fewer than 6 words"
     },
     {
+      "index": 571,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
       "index": 572,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 573,
       "reason": "review contains emoji"
-    },
-    {
-      "index": 574,
-      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 575,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 578,
+      "index": 576,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 577,
       "reason": "review contains emoji"
     },
     {
@@ -1676,7 +1740,7 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 582,
+      "index": 583,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -1684,27 +1748,23 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 585,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
       "index": 586,
       "reason": "review_text has fewer than 6 words"
     },
     {
+      "index": 588,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 589,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
       "index": 590,
-      "reason": "non-English review_text"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 591,
-      "reason": "review contains emoji"
-    },
-    {
-      "index": 592,
-      "reason": "review contains emoji"
-    },
-    {
-      "index": 593,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -1713,26 +1773,26 @@
     },
     {
       "index": 595,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 596,
-      "reason": "non-English review_text"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 597,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 599,
+      "index": 598,
       "reason": "review contains emoji"
+    },
+    {
+      "index": 599,
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 600,
-      "reason": "review contains emoji"
-    },
-    {
-      "index": 601,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -1740,15 +1800,11 @@
       "reason": "review contains emoji"
     },
     {
-      "index": 603,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
       "index": 604,
       "reason": "review contains emoji"
     },
     {
-      "index": 605,
+      "index": 606,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -1764,24 +1820,8 @@
       "reason": "review contains emoji"
     },
     {
-      "index": 610,
+      "index": 613,
       "reason": "review contains emoji"
-    },
-    {
-      "index": 611,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 612,
-      "reason": "review contains emoji"
-    },
-    {
-      "index": 614,
-      "reason": "non-English review_text"
-    },
-    {
-      "index": 615,
-      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 616,
@@ -1792,16 +1832,8 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 619,
+      "index": 622,
       "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 620,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 621,
-      "reason": "non-English review_text"
     },
     {
       "index": 623,
@@ -1809,27 +1841,27 @@
     },
     {
       "index": 625,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
-      "index": 626,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 627,
-      "reason": "review_text has fewer than 6 words"
+      "index": 628,
+      "reason": "review contains emoji"
     },
     {
       "index": 629,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 631,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 632,
       "reason": "review contains emoji"
     },
     {
       "index": 633,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 634,
@@ -1837,15 +1869,19 @@
     },
     {
       "index": 635,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 636,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 637,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 638,
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 639,
@@ -1873,6 +1909,10 @@
     },
     {
       "index": 645,
+      "reason": "review contains emoji"
+    },
+    {
+      "index": 646,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -1881,7 +1921,7 @@
     },
     {
       "index": 648,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 650,
@@ -1889,31 +1929,31 @@
     },
     {
       "index": 651,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 652,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 653,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
       "index": 654,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 655,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
+    },
+    {
+      "index": 656,
+      "reason": "review contains emoji"
     },
     {
       "index": 657,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 658,
-      "reason": "non-English review_text"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 659,
@@ -1921,14 +1961,18 @@
     },
     {
       "index": 660,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 661,
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 662,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 664,
+      "index": 663,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -1948,16 +1992,16 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 670,
-      "reason": "review contains emoji"
+      "index": 669,
+      "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 671,
-      "reason": "review contains emoji"
+      "index": 670,
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 672,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 673,
@@ -1976,55 +2020,71 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
+      "index": 677,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
       "index": 678,
       "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 679,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 680,
-      "reason": "review contains emoji"
-    },
-    {
-      "index": 681,
       "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 682,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 683,
-      "reason": "review contains emoji"
     },
     {
       "index": 684,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "non-English review_text"
     },
     {
       "index": 687,
+      "reason": "review contains emoji"
+    },
+    {
+      "index": 688,
       "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 689,
+      "reason": "review contains emoji"
     },
     {
       "index": 690,
       "reason": "review_text has fewer than 6 words"
     },
     {
+      "index": 691,
+      "reason": "review contains emoji"
+    },
+    {
+      "index": 693,
+      "reason": "review contains emoji"
+    },
+    {
       "index": 696,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 698,
+      "index": 697,
       "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 700,
+      "reason": "non-English review_text"
     },
     {
       "index": 702,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 703,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 704,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -2032,32 +2092,36 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
+      "index": 706,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
       "index": 707,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 709,
+      "index": 708,
       "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 710,
-      "reason": "review contains emoji"
     },
     {
       "index": 711,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 712,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 714,
+      "index": 713,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 715,
       "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 716,
-      "reason": "non-English review_text"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 717,
@@ -2068,15 +2132,19 @@
       "reason": "review contains emoji"
     },
     {
-      "index": 720,
-      "reason": "review_text has fewer than 6 words"
+      "index": 719,
+      "reason": "review contains emoji"
     },
     {
-      "index": 721,
-      "reason": "review_text has fewer than 6 words"
+      "index": 720,
+      "reason": "review contains emoji"
     },
     {
       "index": 722,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 723,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -2084,23 +2152,31 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
+      "index": 725,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 726,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
       "index": 727,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 728,
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 729,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 730,
-      "reason": "review contains emoji"
-    },
-    {
-      "index": 731,
-      "reason": "review contains emoji"
-    },
-    {
       "index": 732,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 734,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -2112,6 +2188,10 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
+      "index": 738,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
       "index": 739,
       "reason": "review_text has fewer than 6 words"
     },
@@ -2120,12 +2200,12 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 743,
-      "reason": "review_text has fewer than 6 words"
+      "index": 741,
+      "reason": "review contains emoji"
     },
     {
-      "index": 745,
-      "reason": "non-English review_text"
+      "index": 743,
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 746,
@@ -2133,34 +2213,30 @@
     },
     {
       "index": 747,
-      "reason": "review contains emoji"
-    },
-    {
-      "index": 748,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 750,
       "reason": "review contains emoji"
     },
     {
-      "index": 751,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
       "index": 752,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 753,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 754,
       "reason": "review contains emoji"
     },
     {
+      "index": 753,
+      "reason": "review contains emoji"
+    },
+    {
+      "index": 754,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
       "index": 755,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 756,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -2172,15 +2248,11 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 760,
+      "index": 759,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 761,
-      "reason": "review contains emoji"
-    },
-    {
-      "index": 763,
+      "index": 760,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -2189,39 +2261,51 @@
     },
     {
       "index": 765,
-      "reason": "review contains emoji"
-    },
-    {
-      "index": 768,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 769,
-      "reason": "non-English review_text"
+      "index": 766,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 767,
+      "reason": "review contains emoji"
     },
     {
       "index": 770,
       "reason": "review contains emoji"
     },
     {
-      "index": 773,
+      "index": 771,
       "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 772,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 774,
+      "reason": "review contains emoji"
     },
     {
       "index": 775,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 776,
-      "reason": "review contains emoji"
-    },
-    {
       "index": 777,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 781,
+      "index": 778,
       "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 779,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 780,
+      "reason": "review contains emoji"
     },
     {
       "index": 782,
@@ -2229,6 +2313,10 @@
     },
     {
       "index": 783,
+      "reason": "review contains emoji"
+    },
+    {
+      "index": 784,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -2236,15 +2324,11 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 786,
-      "reason": "review contains emoji"
-    },
-    {
       "index": 788,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 790,
+      "index": 789,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -2256,28 +2340,28 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 794,
+      "index": 793,
       "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 794,
+      "reason": "review contains emoji"
     },
     {
       "index": 795,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 796,
-      "reason": "review contains emoji"
-    },
-    {
       "index": 797,
-      "reason": "review contains emoji"
-    },
-    {
-      "index": 798,
       "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 799,
       "reason": "review contains emoji"
+    },
+    {
+      "index": 800,
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 801,
@@ -2288,7 +2372,7 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 804,
+      "index": 805,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -2304,44 +2388,40 @@
       "reason": "review contains emoji"
     },
     {
+      "index": 809,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 810,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
       "index": 811,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 812,
-      "reason": "review contains emoji"
-    },
-    {
-      "index": 813,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 815,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 816,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 817,
       "reason": "non-English review_text"
     },
     {
-      "index": 818,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 819,
+      "index": 815,
       "reason": "review contains emoji"
     },
     {
-      "index": 822,
+      "index": 817,
+      "reason": "review contains emoji"
+    },
+    {
+      "index": 818,
+      "reason": "review contains emoji"
+    },
+    {
+      "index": 821,
       "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 823,
-      "reason": "non-English review_text"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 824,
@@ -2349,30 +2429,34 @@
     },
     {
       "index": 825,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 826,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 827,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 828,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 833,
+      "index": 829,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 830,
+      "reason": "review contains emoji"
+    },
+    {
+      "index": 831,
       "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 834,
-      "reason": "review contains emoji"
-    },
-    {
-      "index": 835,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -2381,7 +2465,7 @@
     },
     {
       "index": 837,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 839,
@@ -2389,10 +2473,6 @@
     },
     {
       "index": 840,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 841,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -2405,7 +2485,15 @@
     },
     {
       "index": 844,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 845,
       "reason": "review contains emoji"
+    },
+    {
+      "index": 846,
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 847,
@@ -2416,19 +2504,7 @@
       "reason": "review contains emoji"
     },
     {
-      "index": 849,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 850,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
       "index": 851,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 852,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -2436,15 +2512,15 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 854,
+      "index": 855,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 855,
+      "index": 856,
       "reason": "review contains emoji"
     },
     {
-      "index": 856,
+      "index": 857,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -2457,15 +2533,27 @@
     },
     {
       "index": 860,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
+    },
+    {
+      "index": 861,
+      "reason": "review contains emoji"
     },
     {
       "index": 862,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 863,
       "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 864,
+      "reason": "review contains emoji"
+    },
+    {
+      "index": 865,
+      "reason": "review contains emoji"
     },
     {
       "index": 866,
@@ -2477,26 +2565,34 @@
     },
     {
       "index": 869,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 870,
       "reason": "review_text has fewer than 6 words"
     },
     {
+      "index": 871,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
       "index": 872,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 873,
       "reason": "review contains emoji"
     },
     {
-      "index": 874,
-      "reason": "review_text has fewer than 6 words"
+      "index": 875,
+      "reason": "review contains emoji"
     },
     {
       "index": 876,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 877,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -2504,20 +2600,20 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 881,
-      "reason": "review contains emoji"
+      "index": 882,
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 883,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 884,
       "reason": "review contains emoji"
     },
     {
+      "index": 884,
+      "reason": "non-English review_text"
+    },
+    {
       "index": 885,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 886,
@@ -2528,15 +2624,7 @@
       "reason": "review contains emoji"
     },
     {
-      "index": 888,
-      "reason": "review contains emoji"
-    },
-    {
       "index": 889,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 890,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -2549,42 +2637,30 @@
     },
     {
       "index": 893,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 894,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 896,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 898,
-      "reason": "review contains emoji"
-    },
-    {
       "index": 899,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 900,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 901,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 902,
-      "reason": "review contains emoji"
-    },
-    {
       "index": 903,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 905,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -2597,10 +2673,6 @@
     },
     {
       "index": 908,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 909,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -2617,30 +2689,26 @@
     },
     {
       "index": 914,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 915,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 917,
-      "reason": "review_text has fewer than 6 words"
+      "index": 916,
+      "reason": "non-English review_text"
     },
     {
-      "index": 918,
-      "reason": "review contains emoji"
+      "index": 917,
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 919,
       "reason": "review contains emoji"
     },
     {
-      "index": 923,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 924,
+      "index": 922,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -2653,15 +2721,11 @@
     },
     {
       "index": 927,
-      "reason": "review contains emoji"
-    },
-    {
-      "index": 928,
       "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 929,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 930,
@@ -2672,11 +2736,11 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 932,
+      "index": 933,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 934,
+      "index": 935,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -2684,19 +2748,23 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 939,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 940,
+      "index": 938,
       "reason": "review contains emoji"
     },
     {
-      "index": 942,
+      "index": 939,
+      "reason": "review contains emoji"
+    },
+    {
+      "index": 940,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 943,
+      "index": 941,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 942,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -2708,19 +2776,11 @@
       "reason": "review contains emoji"
     },
     {
-      "index": 946,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 947,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
       "index": 948,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 949,
+      "index": 950,
       "reason": "review contains emoji"
     },
     {
@@ -2728,11 +2788,15 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 953,
+      "index": 952,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 954,
+      "index": 955,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 956,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -2741,10 +2805,14 @@
     },
     {
       "index": 958,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 959,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 960,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -2753,10 +2821,6 @@
     },
     {
       "index": 962,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 963,
       "reason": "review contains emoji"
     },
     {
@@ -2768,19 +2832,15 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 968,
-      "reason": "non-English review_text"
-    },
-    {
-      "index": 969,
+      "index": 966,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 971,
+      "index": 972,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 974,
+      "index": 973,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -2789,51 +2849,55 @@
     },
     {
       "index": 976,
-      "reason": "non-English review_text"
-    },
-    {
-      "index": 978,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 981,
+      "index": 977,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 983,
+      "index": 980,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 982,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 984,
       "reason": "review contains emoji"
+    },
+    {
+      "index": 985,
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 986,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 989,
+      "index": 987,
+      "reason": "review contains emoji"
+    },
+    {
+      "index": 988,
       "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 990,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 991,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 992,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
       "index": 994,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 995,
       "reason": "review contains emoji"
-    },
-    {
-      "index": 996,
-      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 997,
@@ -2841,42 +2905,38 @@
     },
     {
       "index": 998,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 999,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1000,
-      "reason": "non-English review_text"
+      "reason": "review contains emoji"
     },
     {
       "index": 1001,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 1002,
-      "reason": "review contains emoji"
-    },
-    {
-      "index": 1003,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 1004,
-      "reason": "review contains emoji"
-    },
-    {
       "index": 1005,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1006,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1007,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 1008,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -2884,28 +2944,32 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 1013,
-      "reason": "review_text has fewer than 6 words"
+      "index": 1011,
+      "reason": "non-English review_text"
     },
     {
       "index": 1014,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 1015,
       "reason": "review_text has fewer than 6 words"
     },
     {
+      "index": 1016,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 1017,
+      "reason": "review contains emoji"
+    },
+    {
       "index": 1018,
       "reason": "review contains emoji"
     },
     {
-      "index": 1019,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
       "index": 1020,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1021,
@@ -2913,7 +2977,11 @@
     },
     {
       "index": 1022,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
+    },
+    {
+      "index": 1023,
+      "reason": "review contains emoji"
     },
     {
       "index": 1024,
@@ -2921,18 +2989,22 @@
     },
     {
       "index": 1025,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1026,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 1027,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 1028,
+      "reason": "review contains emoji"
+    },
+    {
+      "index": 1029,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -2940,7 +3012,15 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
+      "index": 1031,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
       "index": 1032,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 1033,
       "reason": "review contains emoji"
     },
     {
@@ -2948,40 +3028,36 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 1035,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
       "index": 1036,
       "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 1037,
-      "reason": "review contains emoji"
     },
     {
       "index": 1038,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 1041,
+      "index": 1039,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 1045,
+      "index": 1040,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 1043,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 1044,
       "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1046,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1047,
       "reason": "review contains emoji"
-    },
-    {
-      "index": 1048,
-      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1049,
@@ -2993,7 +3069,7 @@
     },
     {
       "index": 1051,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "non-English review_text"
     },
     {
       "index": 1053,
@@ -3001,23 +3077,31 @@
     },
     {
       "index": 1054,
+      "reason": "review contains emoji"
+    },
+    {
+      "index": 1055,
       "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1056,
+      "reason": "review contains emoji"
+    },
+    {
+      "index": 1057,
       "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1058,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1059,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 1060,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 1061,
@@ -3032,16 +3116,20 @@
       "reason": "review contains emoji"
     },
     {
-      "index": 1064,
+      "index": 1065,
       "reason": "review contains emoji"
     },
     {
       "index": 1067,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 1068,
       "reason": "review contains emoji"
+    },
+    {
+      "index": 1069,
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1070,
@@ -3060,7 +3148,7 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 1075,
+      "index": 1074,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -3069,23 +3157,19 @@
     },
     {
       "index": 1078,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1079,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1080,
-      "reason": "review contains emoji"
-    },
-    {
-      "index": 1081,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1082,
-      "reason": "non-English review_text"
+      "reason": "review contains emoji"
     },
     {
       "index": 1083,
@@ -3096,39 +3180,35 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 1085,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
       "index": 1086,
       "reason": "review contains emoji"
     },
     {
+      "index": 1087,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
       "index": 1088,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1089,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 1092,
+      "index": 1091,
       "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 1092,
+      "reason": "review contains emoji"
     },
     {
       "index": 1093,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 1095,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 1096,
-      "reason": "review contains emoji"
-    },
-    {
-      "index": 1097,
+      "index": 1094,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -3145,10 +3225,6 @@
     },
     {
       "index": 1101,
-      "reason": "review contains emoji"
-    },
-    {
-      "index": 1102,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -3156,27 +3232,35 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 1106,
+      "index": 1104,
       "reason": "review contains emoji"
     },
     {
-      "index": 1107,
+      "index": 1105,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 1106,
       "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1109,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 1110,
       "reason": "review contains emoji"
     },
     {
-      "index": 1113,
+      "index": 1110,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 1114,
+      "index": 1111,
+      "reason": "review contains emoji"
+    },
+    {
+      "index": 1112,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 1113,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -3184,24 +3268,24 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
+      "index": 1116,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
       "index": 1117,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 1118,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 1119,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
       "index": 1121,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "non-English review_text"
     },
     {
       "index": 1122,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
+    },
+    {
+      "index": 1123,
+      "reason": "review contains emoji"
     },
     {
       "index": 1124,
@@ -3217,26 +3301,38 @@
     },
     {
       "index": 1127,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "non-English review_text"
     },
     {
       "index": 1128,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 1129,
+      "index": 1130,
+      "reason": "review contains emoji"
+    },
+    {
+      "index": 1131,
+      "reason": "review contains emoji"
+    },
+    {
+      "index": 1132,
       "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1133,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 1134,
       "reason": "review contains emoji"
     },
     {
-      "index": 1137,
+      "index": 1134,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 1135,
+      "reason": "review contains emoji"
+    },
+    {
+      "index": 1136,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -3244,36 +3340,44 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 1140,
+      "index": 1139,
       "reason": "review_text has fewer than 6 words"
     },
     {
+      "index": 1140,
+      "reason": "review contains emoji"
+    },
+    {
       "index": 1141,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 1142,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 1144,
+      "index": 1143,
       "reason": "review contains emoji"
     },
     {
       "index": 1145,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "non-English review_text"
     },
     {
       "index": 1146,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 1148,
-      "reason": "review contains emoji"
+      "index": 1147,
+      "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 1149,
-      "reason": "review contains emoji"
+      "index": 1148,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 1150,
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1151,
@@ -3281,14 +3385,10 @@
     },
     {
       "index": 1152,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "non-English review_text"
     },
     {
-      "index": 1153,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 1155,
+      "index": 1154,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -3296,11 +3396,11 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 1158,
+      "index": 1157,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 1159,
+      "index": 1158,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -3308,16 +3408,16 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 1161,
-      "reason": "review_text has fewer than 6 words"
+      "index": 1162,
+      "reason": "review contains emoji"
     },
     {
-      "index": 1163,
+      "index": 1164,
       "reason": "review contains emoji"
     },
     {
       "index": 1165,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1166,
@@ -3325,19 +3425,15 @@
     },
     {
       "index": 1167,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 1168,
       "reason": "review contains emoji"
     },
     {
-      "index": 1169,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
       "index": 1170,
-      "reason": "non-English review_text"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1171,
@@ -3345,7 +3441,7 @@
     },
     {
       "index": 1172,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1173,
@@ -3357,14 +3453,10 @@
     },
     {
       "index": 1175,
-      "reason": "review contains emoji"
-    },
-    {
-      "index": 1176,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 1177,
+      "index": 1176,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -3373,14 +3465,14 @@
     },
     {
       "index": 1179,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 1180,
       "reason": "review contains emoji"
     },
     {
       "index": 1181,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 1182,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -3396,24 +3488,40 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
+      "index": 1186,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
       "index": 1188,
       "reason": "review_text has fewer than 6 words"
     },
     {
+      "index": 1189,
+      "reason": "non-English review_text"
+    },
+    {
       "index": 1190,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1191,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 1193,
       "reason": "review_text has fewer than 6 words"
     },
     {
+      "index": 1195,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 1196,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
       "index": 1197,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1198,
@@ -3421,31 +3529,47 @@
     },
     {
       "index": 1199,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 1201,
       "reason": "review contains emoji"
     },
     {
-      "index": 1200,
+      "index": 1202,
       "reason": "review contains emoji"
     },
     {
       "index": 1203,
-      "reason": "non-English review_text"
+      "reason": "review contains emoji"
     },
     {
       "index": 1204,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 1205,
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1206,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1207,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 1208,
+      "index": 1209,
       "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 1210,
+      "reason": "review contains emoji"
+    },
+    {
+      "index": 1211,
+      "reason": "review contains emoji"
     },
     {
       "index": 1212,
@@ -3457,14 +3581,10 @@
     },
     {
       "index": 1214,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 1215,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 1216,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -3472,31 +3592,7 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 1220,
-      "reason": "non-English review_text"
-    },
-    {
       "index": 1221,
-      "reason": "review contains emoji"
-    },
-    {
-      "index": 1222,
-      "reason": "review contains emoji"
-    },
-    {
-      "index": 1223,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 1224,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 1225,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 1226,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -3504,23 +3600,7 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 1228,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
       "index": 1229,
-      "reason": "review contains emoji"
-    },
-    {
-      "index": 1230,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 1231,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 1232,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -3529,47 +3609,39 @@
     },
     {
       "index": 1234,
-      "reason": "review contains emoji"
-    },
-    {
-      "index": 1235,
       "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1236,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1238,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 1239,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
       "index": 1240,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1241,
       "reason": "review contains emoji"
     },
     {
+      "index": 1242,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
       "index": 1243,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 1244,
+      "index": 1245,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 1245,
-      "reason": "review contains emoji"
-    },
-    {
-      "index": 1246,
-      "reason": "review contains emoji"
+      "index": 1247,
+      "reason": "non-English review_text"
     },
     {
       "index": 1248,
@@ -3584,27 +3656,35 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 1253,
-      "reason": "review contains emoji"
-    },
-    {
-      "index": 1254,
-      "reason": "review contains emoji"
-    },
-    {
-      "index": 1257,
+      "index": 1252,
       "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 1253,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 1255,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 1258,
+      "reason": "review contains emoji"
     },
     {
       "index": 1260,
-      "reason": "non-English review_text"
-    },
-    {
-      "index": 1262,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 1264,
+      "index": 1261,
+      "reason": "review contains emoji"
+    },
+    {
+      "index": 1262,
+      "reason": "review contains emoji"
+    },
+    {
+      "index": 1263,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -3617,14 +3697,10 @@
     },
     {
       "index": 1270,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 1272,
-      "reason": "review contains emoji"
-    },
-    {
-      "index": 1273,
+      "index": 1271,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -3633,7 +3709,7 @@
     },
     {
       "index": 1276,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "non-English review_text"
     },
     {
       "index": 1277,
@@ -3641,15 +3717,15 @@
     },
     {
       "index": 1278,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 1279,
-      "reason": "non-English review_text"
+      "reason": "review contains emoji"
     },
     {
       "index": 1281,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 1282,
@@ -3657,22 +3733,34 @@
     },
     {
       "index": 1283,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1284,
-      "reason": "non-English review_text"
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 1285,
+      "reason": "review contains emoji"
+    },
+    {
+      "index": 1286,
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1288,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 1289,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 1293,
+      "index": 1291,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 1292,
       "reason": "review contains emoji"
     },
     {
@@ -3684,8 +3772,8 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 1297,
-      "reason": "review_text has fewer than 6 words"
+      "index": 1296,
+      "reason": "review contains emoji"
     },
     {
       "index": 1299,
@@ -3693,15 +3781,11 @@
     },
     {
       "index": 1300,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "non-English review_text"
     },
     {
-      "index": 1302,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 1303,
-      "reason": "review_text has fewer than 6 words"
+      "index": 1301,
+      "reason": "review contains emoji"
     },
     {
       "index": 1304,
@@ -3709,6 +3793,10 @@
     },
     {
       "index": 1306,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 1307,
       "reason": "review contains emoji"
     },
     {
@@ -3716,23 +3804,15 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 1309,
-      "reason": "review contains emoji"
-    },
-    {
-      "index": 1311,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
       "index": 1312,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1313,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 1315,
+      "index": 1314,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -3741,14 +3821,14 @@
     },
     {
       "index": 1317,
+      "reason": "review contains emoji"
+    },
+    {
+      "index": 1319,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 1318,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 1320,
+      "index": 1321,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -3756,12 +3836,12 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 1324,
+      "index": 1323,
       "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1325,
-      "reason": "non-English review_text"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1326,
@@ -3773,26 +3853,22 @@
     },
     {
       "index": 1328,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 1329,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1330,
       "reason": "review contains emoji"
     },
     {
-      "index": 1331,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
       "index": 1332,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 1334,
+      "index": 1333,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -3805,31 +3881,27 @@
     },
     {
       "index": 1338,
-      "reason": "review contains emoji"
-    },
-    {
-      "index": 1339,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 1340,
-      "reason": "non-English review_text"
+      "index": 1339,
+      "reason": "review contains emoji"
     },
     {
       "index": 1342,
       "reason": "review contains emoji"
     },
     {
-      "index": 1344,
+      "index": 1343,
       "reason": "review contains emoji"
     },
     {
-      "index": 1345,
+      "index": 1344,
       "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1346,
-      "reason": "non-English review_text"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1347,
@@ -3837,7 +3909,7 @@
     },
     {
       "index": 1348,
-      "reason": "review contains emoji"
+      "reason": "non-English review_text"
     },
     {
       "index": 1349,
@@ -3845,47 +3917,43 @@
     },
     {
       "index": 1350,
+      "reason": "review contains emoji"
+    },
+    {
+      "index": 1353,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 1351,
-      "reason": "review_text has fewer than 6 words"
+      "index": 1354,
+      "reason": "non-English review_text"
     },
     {
-      "index": 1352,
+      "index": 1355,
       "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1356,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 1357,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 1358,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1359,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 1361,
-      "reason": "non-English review_text"
-    },
-    {
-      "index": 1362,
+      "index": 1364,
       "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 1363,
-      "reason": "review contains emoji"
     },
     {
       "index": 1365,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 1366,
@@ -3897,7 +3965,7 @@
     },
     {
       "index": 1368,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 1370,
@@ -3908,23 +3976,23 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
+      "index": 1372,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
       "index": 1373,
       "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1374,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 1375,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 1376,
       "reason": "review contains emoji"
     },
     {
-      "index": 1377,
+      "index": 1375,
+      "reason": "review contains emoji"
+    },
+    {
+      "index": 1378,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -3957,54 +4025,54 @@
     },
     {
       "index": 1386,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 1387,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 1388,
+      "index": 1389,
       "reason": "review contains emoji"
     },
     {
       "index": 1390,
-      "reason": "non-English review_text"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1391,
-      "reason": "review contains emoji"
-    },
-    {
-      "index": 1392,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1393,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1394,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 1395,
+      "index": 1397,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 1398,
+      "index": 1399,
       "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 1400,
+      "reason": "review contains emoji"
     },
     {
       "index": 1401,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 1402,
+      "index": 1403,
       "reason": "review contains emoji"
     },
     {
-      "index": 1403,
+      "index": 1404,
       "reason": "review contains emoji"
     },
     {
@@ -4012,11 +4080,7 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 1406,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 1408,
+      "index": 1407,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -4024,16 +4088,8 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 1411,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
       "index": 1412,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 1413,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 1414,
@@ -4044,11 +4100,27 @@
       "reason": "review contains emoji"
     },
     {
-      "index": 1419,
+      "index": 1416,
       "reason": "review_text has fewer than 6 words"
     },
     {
+      "index": 1417,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 1418,
+      "reason": "review contains emoji"
+    },
+    {
+      "index": 1419,
+      "reason": "review contains emoji"
+    },
+    {
       "index": 1420,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 1421,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -4057,38 +4129,38 @@
     },
     {
       "index": 1423,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1424,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1425,
       "reason": "review contains emoji"
     },
     {
-      "index": 1426,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
       "index": 1427,
-      "reason": "review contains emoji"
-    },
-    {
-      "index": 1428,
       "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1429,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 1430,
       "reason": "review_text has fewer than 6 words"
     },
     {
+      "index": 1431,
+      "reason": "review contains emoji"
+    },
+    {
       "index": 1432,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 1433,
       "reason": "review contains emoji"
     },
     {
@@ -4096,12 +4168,8 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 1435,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
       "index": 1436,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1437,
@@ -4109,7 +4177,7 @@
     },
     {
       "index": 1438,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1439,
@@ -4120,11 +4188,19 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 1441,
-      "reason": "non-English review_text"
+      "index": 1442,
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1443,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 1444,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 1445,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -4132,11 +4208,11 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 1447,
-      "reason": "review contains emoji"
+      "index": 1448,
+      "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 1448,
+      "index": 1449,
       "reason": "review contains emoji"
     },
     {
@@ -4144,31 +4220,39 @@
       "reason": "review contains emoji"
     },
     {
-      "index": 1451,
-      "reason": "review contains emoji"
-    },
-    {
-      "index": 1452,
+      "index": 1454,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 1454,
-      "reason": "review contains emoji"
+      "index": 1455,
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1456,
       "reason": "review_text has fewer than 6 words"
     },
     {
+      "index": 1457,
+      "reason": "review contains emoji"
+    },
+    {
       "index": 1458,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 1459,
       "reason": "review_text has fewer than 6 words"
     },
     {
+      "index": 1460,
+      "reason": "review contains emoji"
+    },
+    {
       "index": 1461,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 1462,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -4176,8 +4260,12 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 1468,
-      "reason": "review contains emoji"
+      "index": 1465,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 1467,
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1470,
@@ -4188,7 +4276,23 @@
       "reason": "review contains emoji"
     },
     {
+      "index": 1473,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
       "index": 1474,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 1475,
+      "reason": "review contains emoji"
+    },
+    {
+      "index": 1476,
+      "reason": "review contains emoji"
+    },
+    {
+      "index": 1477,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -4201,14 +4305,14 @@
     },
     {
       "index": 1480,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 1481,
       "reason": "review contains emoji"
     },
     {
-      "index": 1483,
+      "index": 1482,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 1484,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -4216,12 +4320,8 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 1487,
-      "reason": "review contains emoji"
-    },
-    {
       "index": 1488,
-      "reason": "non-English review_text"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1489,
@@ -4233,11 +4333,15 @@
     },
     {
       "index": 1492,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1493,
       "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 1494,
+      "reason": "review contains emoji"
     },
     {
       "index": 1495,
@@ -4248,23 +4352,15 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 1497,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 1498,
+      "index": 1499,
       "reason": "non-English review_text"
     },
     {
-      "index": 1499,
-      "reason": "review contains emoji"
+      "index": 1500,
+      "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 1503,
-      "reason": "review contains emoji"
-    },
-    {
-      "index": 1504,
+      "index": 1502,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -4273,26 +4369,14 @@
     },
     {
       "index": 1506,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 1507,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 1508,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "non-English review_text"
     },
     {
       "index": 1509,
-      "reason": "review contains emoji"
-    },
-    {
-      "index": 1510,
-      "reason": "review contains emoji"
-    },
-    {
-      "index": 1511,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -4300,43 +4384,47 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 1516,
-      "reason": "review_text has fewer than 6 words"
+      "index": 1514,
+      "reason": "review contains emoji"
     },
     {
       "index": 1517,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 1519,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
       "index": 1520,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1521,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 1522,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1523,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 1524,
+      "index": 1525,
       "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1526,
+      "reason": "review contains emoji"
+    },
+    {
+      "index": 1527,
       "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1528,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 1529,
       "reason": "review contains emoji"
     },
     {
@@ -4344,43 +4432,47 @@
       "reason": "review contains emoji"
     },
     {
+      "index": 1531,
+      "reason": "non-English review_text"
+    },
+    {
+      "index": 1532,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
       "index": 1533,
+      "reason": "review contains emoji"
+    },
+    {
+      "index": 1534,
       "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1535,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 1536,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 1537,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 1538,
-      "reason": "review contains emoji"
-    },
-    {
-      "index": 1539,
-      "reason": "review contains emoji"
-    },
-    {
-      "index": 1540,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1541,
-      "reason": "review contains emoji"
-    },
-    {
-      "index": 1543,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1544,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 1545,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -4388,16 +4480,8 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 1547,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 1548,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
       "index": 1549,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 1550,
@@ -4405,7 +4489,7 @@
     },
     {
       "index": 1551,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 1552,
@@ -4421,10 +4505,14 @@
     },
     {
       "index": 1556,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 1557,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 1558,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -4436,12 +4524,8 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 1562,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
       "index": 1563,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 1565,
@@ -4457,34 +4541,14 @@
     },
     {
       "index": 1568,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 1569,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 1570,
-      "reason": "review contains emoji"
-    },
-    {
-      "index": 1571,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
       "index": 1572,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 1573,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 1574,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 1575,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -4493,7 +4557,7 @@
     },
     {
       "index": 1577,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 1578,
@@ -4508,6 +4572,10 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
+      "index": 1581,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
       "index": 1582,
       "reason": "review_text has fewer than 6 words"
     },
@@ -4516,7 +4584,7 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 1586,
+      "index": 1585,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -4525,42 +4593,38 @@
     },
     {
       "index": 1589,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 1590,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1591,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1592,
-      "reason": "non-English review_text"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1593,
       "reason": "review_text has fewer than 6 words"
     },
     {
+      "index": 1594,
+      "reason": "review contains emoji"
+    },
+    {
       "index": 1595,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
-      "index": 1596,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 1597,
+      "index": 1598,
       "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1599,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 1600,
       "reason": "review contains emoji"
     },
     {
@@ -4577,10 +4641,6 @@
     },
     {
       "index": 1604,
-      "reason": "review contains emoji"
-    },
-    {
-      "index": 1605,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -4589,23 +4649,27 @@
     },
     {
       "index": 1607,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 1609,
       "reason": "review contains emoji"
     },
     {
-      "index": 1608,
-      "reason": "review_text has fewer than 6 words"
+      "index": 1610,
+      "reason": "review contains emoji"
     },
     {
       "index": 1611,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 1612,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 1613,
-      "reason": "review contains emoji"
+      "reason": "non-English review_text"
     },
     {
       "index": 1614,
@@ -4613,34 +4677,22 @@
     },
     {
       "index": 1615,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1616,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1617,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 1618,
-      "reason": "non-English review_text"
+      "reason": "review contains emoji"
     },
     {
       "index": 1619,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 1620,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 1621,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 1622,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -4649,19 +4701,15 @@
     },
     {
       "index": 1624,
-      "reason": "review contains emoji"
-    },
-    {
-      "index": 1625,
       "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1626,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1627,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 1628,
@@ -4681,7 +4729,7 @@
     },
     {
       "index": 1632,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 1633,
@@ -4692,12 +4740,8 @@
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 1635,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
       "index": 1637,
-      "reason": "review_text has fewer than 6 words"
+      "reason": "review contains emoji"
     },
     {
       "index": 1638,
@@ -4705,26 +4749,22 @@
     },
     {
       "index": 1639,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1640,
+      "reason": "review contains emoji"
+    },
+    {
+      "index": 1643,
       "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 1641,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 1642,
+      "index": 1644,
       "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1645,
-      "reason": "review contains emoji"
-    },
-    {
-      "index": 1646,
       "reason": "review_text has fewer than 6 words"
     },
     {
@@ -4733,11 +4773,19 @@
     },
     {
       "index": 1648,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
-      "index": 1650,
-      "reason": "review contains emoji"
+      "index": 1649,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 1651,
+      "reason": "review_text has fewer than 6 words"
+    },
+    {
+      "index": 1652,
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1654,
@@ -4757,39 +4805,23 @@
     },
     {
       "index": 1658,
-      "reason": "review contains emoji"
+      "reason": "review_text has fewer than 6 words"
     },
     {
       "index": 1659,
-      "reason": "review contains emoji"
-    },
-    {
-      "index": 1662,
       "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 1663,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 1670,
-      "reason": "review_text has fewer than 6 words"
-    },
-    {
-      "index": 1674,
-      "reason": "review contains emoji"
     }
   ],
   "duplicates_removed": 0,
-  "final_count": 480,
+  "final_count": 460,
   "platform_counts": {
     "app_store": 0,
-    "play_store": 480
+    "play_store": 460
   },
   "rating_label_counts": {
-    "negative": 193,
-    "neutral": 31,
-    "positive": 256
+    "negative": 178,
+    "neutral": 32,
+    "positive": 250
   },
   "standard_fields": [
     "review_id",
